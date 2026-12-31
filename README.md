@@ -9,6 +9,8 @@ Stable tag: nightly
 License: GPL 3.0 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
+ブロックエディターとクラシックエディターでルビ（ruby）、インライン引用（q）、定義リスト（dl）などを入力できます。
+
 ## Description
 
 このプラグインはWordPressのエディターにrubyタグを入力する機能を追加します。

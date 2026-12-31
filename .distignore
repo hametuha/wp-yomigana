@@ -1,7 +1,7 @@
 # .distignore: files excluded from the WordPress.org package.
 # Runtime files that MUST ship: wp-yomigana.php, uninstall.php, src/ (PSR-0 classes),
 # templates/, vendor/ (+ composer.json), assets/css, assets/js/dist, assets/img,
-# LISENCE, readme.txt (generated from README.md on deploy).
+# LICENSE, readme.txt (generated from README.md on deploy).
 
 # VCS / CI / editor
 .git
